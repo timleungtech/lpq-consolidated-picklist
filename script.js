@@ -225,7 +225,8 @@ if (templateValue == 'NY - KITCHEN PREP (order by noon) (Corporate)' ||
     const warningsDanish = data
         .filter(entry => 
             entry.orderQty % 1 !== 0 || 
-            entry.orderQty >= 20
+            entry.orderQty >= 20 || 
+            entry.productName.includes('KINGS')
         )
         .filter(entry => entry.customer !== null)
     console.table(warningsDanish)
@@ -236,8 +237,7 @@ if (templateValue == 'NY - KITCHEN PREP (order by noon) (Corporate)' ||
             entry.orderQty >= 10 || 
             entry.productName.includes('LARGE') || 
             entry.productName.includes('MOUSSE CAKE CHOCOLATE') || 
-            entry.productName.includes('TIRAMISU') || 
-            entry.productName.includes('KINGS')
+            entry.productName.includes('TIRAMISU')
         )
         .filter(entry => entry.customer !== null)
     console.table(warningsDp)

@@ -236,7 +236,8 @@ if (templateValue == 'NY - KITCHEN PREP (order by noon) (Corporate)' ||
             entry.orderQty >= 10 || 
             entry.productName.includes('LARGE') || 
             entry.productName.includes('MOUSSE CAKE CHOCOLATE') || 
-            entry.productName.includes('TIRAMISU')
+            entry.productName.includes('TIRAMISU') || 
+            entry.productName.includes('KINGS')
         )
         .filter(entry => entry.customer !== null)
     console.table(warningsDp)
